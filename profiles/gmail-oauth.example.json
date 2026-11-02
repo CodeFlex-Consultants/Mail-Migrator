@@ -1,0 +1,9 @@
+{
+  "source": {
+    "provider": "gmail",
+    "email": "your.name@gmail.com",
+    "auth": "google_oauth",
+    "google_client_secrets_file": "../google-client-secrets.json"
+  },
+  "destination": {"provider": "outlook", "email": "your.name@outlook.com", "auth": "microsoft_oauth"}
+}

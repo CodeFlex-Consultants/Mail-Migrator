@@ -1,0 +1,7 @@
+{
+  "source": {"provider": "gmail", "email": "your.name@gmail.com", "auth": "password"},
+  "destination": {"provider": "outlook", "email": "your.name@outlook.com", "auth": "microsoft_oauth"},
+  "batch_size": 25,
+  "deduplicate_existing": true,
+  "gmail_all_mail": true
+}

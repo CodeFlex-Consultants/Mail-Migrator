@@ -1,0 +1,16 @@
+{
+  "source": {
+    "email": "previous@ntlworld.com",
+    "provider": "virgin",
+    "auth": "password"
+  },
+  "destination": {
+    "email": "new@outlook.com",
+    "provider": "outlook",
+    "auth": "microsoft_oauth"
+  },
+  "batch_size": 25,
+  "deduplicate_existing": true,
+  "gmail_all_mail": true,
+  "delete_after_copy": false
+}

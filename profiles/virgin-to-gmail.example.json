@@ -1,0 +1,5 @@
+{
+  "source": {"provider": "virgin", "email": "previous@ntlworld.com", "auth": "password"},
+  "destination": {"provider": "gmail", "email": "your.name@gmail.com", "auth": "password"},
+  "deduplicate_existing": true
+}

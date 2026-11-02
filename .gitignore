@@ -1,0 +1,121 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+*.tar.gz
+*.zip
+*.sha256
+
+# Testing & Coverage
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Linting & Type Checking
+.ruff_cache/
+.mypy_cache/
+
+# Database files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3*
+*.db
+
+# Configuration (contains credentials)
+config.json
+microsoft_app.json
+google-client-secrets.json
+rclone.conf
+
+# Runtime state
+state/
+reports/
+migration-reports/
+undefined/
+*.log
+*.partial
+
+# Tools & Dependencies
+.tools/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+.env.*
+*.bak
+*.tmp
+*.temp
+
+# AI Tooling
+.kilo/
+.serena/
+.codeflex/*
+!.codeflex/*.lock
+
+# Profiles (contains credentials)
+profiles/*.json
+!profiles/*.example.json
+
+# Lock files
+*.pid
+*.lock
+
+# Additional Python artifacts
+.tox/
+.nox/
+.eggs/
+*.manifest
+*.spec
+Pipfile*
+.ipynb_checkpoints/
+
+# Coverage reports
+coverage.xml
+*.cover
+.coverage.*
+
+# IDE (additional)
+.spyderproject
+.spyproject
+.ropeproject
+.settings/
+.project
+.pydevproject
+
+# Package manager locks
+uv.lock
+poetry.lock
+pdm.lock
+
+# Python version
+.python-version
+
+# Cache
+.cache/
+
+# Security
+*.pem
+*.key
+*.crt
+*.pfx
+.secrets
+secrets/
